@@ -3,17 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio - WEB I.A. CITEC S.A.S.</title>
+    <title>Inicio - CITEC S.A.S.</title>
     <link rel="icon" href="Logo.png" type="image/png">
-    <link rel="stylesheet" href="css/styles.css">      
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font-family: Arial, sans-serif; background-color: #f4f6f9; }
+        .main-header { background-color: #111; color: #fff; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .logo-container { display: flex; align-items: center; gap: 12px; }
+        .logo-text { font-weight: bold; font-size: 18px; color: #fff; }
+        .nav-bar ul { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; flex-wrap: wrap; }
+        .nav-bar a { color: #fff; text-decoration: none; font-size: 14px; }
+        .nav-bar a.active, .nav-bar a:hover { color: rgb(225, 223, 93); font-weight: bold; }
+        .container { flex: 1; display: flex; flex-direction: column; padding: 40px 20px 20px 20px; text-align: center; }
+        .engineering-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; max-width: 1200px; margin: 0 auto; }
+        .eng-card { background: #ffffff; border: 1px solid #ddd; border-radius: 8px; width: 220px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center; }
+        .btn-servicio { display: inline-block; background-color: #225a99; color: #fff; padding: 8px 16px; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold; }
+        .btn-servicio:hover { background-color: #194373; }
+        footer { background-color: #111; color: #fff; text-align: center; padding: 20px; font-size: 14px; width: 100%; box-sizing: border-box; }
+    </style>
 </head>
-<body style="margin: 0; min-height: 100vh; display: flex; flex-direction: column; font-family: Arial, sans-serif;">
+<body>
 
-    <!-- Encabezado / Navegación Uniforme -->
     <header class="main-header">
         <div class="logo-container">
-            <img src="Logo.png" alt="Ingenieros Asociados CITEC S.A.S." width="50px" height="50px">    
-            <span class="logo-text">Ingenieros Asociados <span style="font-size: 50%; color: rgb(225, 223, 93);">CITEC S.A.S.</span></span>
+            <img src="Logo.png" alt="CITEC S.A.S." width="50" height="50">    
+            <span class="logo-text">Ingenieros Asociados <span style="font-size: 65%; color: rgb(225, 223, 93);">CITEC S.A.S.</span></span>
         </div>
         <nav class="nav-bar">
             <ul>
@@ -30,8 +44,7 @@
         </nav>
     </header>
 
-    <!-- Contenido Principal de Bienvenida -->
-    <main class="container" style="flex: 1; display: flex; flex-direction: column; padding: 40px 20px 20px 20px; text-align: center;">
+    <main class="container">
         <div>
             <h1 style="font-size: 32px; color: #000; font-weight: bold; margin-bottom: 10px;">
                 ¡Bienvenido a la Ingeniería del Futuro!
@@ -40,48 +53,39 @@
                 Seleccione una de nuestras ramas especializadas de ingeniería para conocer nuestros servicios y soluciones.
             </p>
 
-            <!-- Panel de Ingenierías Involucradas -->
-            <div class="engineering-grid" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; max-width: 1200px; margin: 0 auto;">
-                
-                <!-- Tarjeta Civil -->
-                <div class="eng-card" style="background: #ffffff; border: 1px solid #ddd; border-radius: 8px; width: 220px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center;">
+            <div class="engineering-grid">
+                <div class="eng-card">
                     <div style="font-size: 35px; margin-bottom: 10px;">🏗️</div>
                     <h3 style="font-size: 18px; color: #225a99; font-weight: bold; margin-bottom: 15px;">Ingeniería Civil</h3>
-                    <a href="civil.html" style="display: inline-block; background-color: #225a99; color: #fff; padding: 8px 16px; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold;">Ver Servicios</a>
+                    <a href="civil.html" class="btn-servicio">Ver Servicios</a>
                 </div>
 
-                <!-- Tarjeta Industrial -->
-                <div class="eng-card" style="background: #ffffff; border: 1px solid #ddd; border-radius: 8px; width: 220px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center;">
+                <div class="eng-card">
                     <div style="font-size: 35px; margin-bottom: 10px;">🏭</div>
                     <h3 style="font-size: 18px; color: #225a99; font-weight: bold; margin-bottom: 15px;">I. Industrial</h3>
-                    <a href="Industrial.html" style="display: inline-block; background-color: #225a99; color: #fff; padding: 8px 16px; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold;">Ver Servicios</a>
+                    <a href="Industrial.html" class="btn-servicio">Ver Servicios</a>
                 </div>
 
-                <!-- Tarjeta Agrícola -->
-                <div class="eng-card" style="background: #ffffff; border: 1px solid #ddd; border-radius: 8px; width: 220px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center;">
+                <div class="eng-card">
                     <div style="font-size: 35px; margin-bottom: 10px;">🚜</div>
                     <h3 style="font-size: 18px; color: #225a99; font-weight: bold; margin-bottom: 15px;">I. Agrícola</h3>
-                    <a href="Agricola.html" style="display: inline-block; background-color: #225a99; color: #fff; padding: 8px 16px; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold;">Ver Servicios</a>
+                    <a href="Agricola.html" class="btn-servicio">Ver Servicios</a>
                 </div>
 
-                <!-- Tarjeta Alimentos -->
-                <div class="eng-card" style="background: #ffffff; border: 1px solid #ddd; border-radius: 8px; width: 220px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center;">
+                <div class="eng-card">
                     <div style="font-size: 35px; margin-bottom: 10px;">🧪</div>
                     <h3 style="font-size: 18px; color: #225a99; font-weight: bold; margin-bottom: 15px;">I. Alimentos</h3>
-                    <a href="Alimentos.html" style="display: inline-block; background-color: #225a99; color: #fff; padding: 8px 16px; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold;">Ver Servicios</a>
+                    <a href="Alimentos.html" class="btn-servicio">Ver Servicios</a>
                 </div>
 
-                <!-- Tarjeta Mecánica -->
-                <div class="eng-card" style="background: #ffffff; border: 1px solid #ddd; border-radius: 8px; width: 220px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center;">
+                <div class="eng-card">
                     <div style="font-size: 35px; margin-bottom: 10px;">⚙️</div>
                     <h3 style="font-size: 18px; color: #225a99; font-weight: bold; margin-bottom: 15px;">I. Mecánica</h3>
-                    <a href="Mecanica.html" style="display: inline-block; background-color: #225a99; color: #fff; padding: 8px 16px; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: bold;">Ver Servicios</a>
+                    <a href="Mecanica.html" class="btn-servicio">Ver Servicios</a>
                 </div>
-
             </div>
         </div>
 
-        <!-- Botón de regreso al login centrado antes del pie de página -->
         <div style="margin-top: auto; padding-top: 40px; text-align: center;">
             <a href="login.html" style="display: inline-block; background-color: #111; color: rgb(225, 223, 93); padding: 10px 24px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 14px;">
                 ← Volver al login
@@ -89,9 +93,8 @@
         </div>
     </main>
 
-    <!-- Pie de página -->
-    <footer style="display: flex; justify-content: center; align-items: center; text-align: center; padding: 20px; border-top: 1px solid #ddd; font-size: 14px; color: #555; width: 100%; box-sizing: border-box;">
-        © 2026 Ingenieros Asociados <span style="font-size: 50%; color: rgb(225, 223, 93); margin: 0 4px;">CITEC S.A.S.</span> Todos los derechos reservados.
+    <footer>
+        © 2026 Ingenieros Asociados <span style="font-size: 65%; color: rgb(225, 223, 93);">CITEC S.A.S.</span>. Todos los derechos reservados.
     </footer>
 
 </body>
