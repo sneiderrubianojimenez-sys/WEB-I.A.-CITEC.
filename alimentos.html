@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingeniería de Alimentos - CITEC S.A.S.</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #0b0c10;
+            color: #ffffff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-box {
+            background-color: #ffffff;
+            color: #0b0c10;
+            font-weight: bold;
+            padding: 6px 10px;
+            font-size: 16px;
+            border-radius: 3px;
+        }
+
+        .brand-name {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .brand-name span {
+            color: #d4af37;
+            font-size: 13px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover, nav a.active {
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 850px;
+            padding: 40px 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        .card h1 {
+            color: #111827;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .card h2 {
+            color: #1e4b8a;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .card p.intro {
+            color: #4b5563;
+            font-size: 14px;
+            line-height: 1.6;
+            max-width: 680px;
+            margin: 0 auto 30px auto;
+        }
+
+        .services-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            text-align: left;
+            margin-bottom: 35px;
+        }
+
+        .service-item {
+            background-color: #f8fafc;
+            border-left: 4px solid #1e4b8a;
+            padding: 18px 22px;
+            border-radius: 6px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .service-item:hover {
+            transform: translateX(4px);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .service-item h3 {
+            color: #1e4b8a;
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+
+        .service-item p {
+            color: #555;
+            font-size: 13.5px;
+            line-height: 1.4;
+        }
+
+        .btn-inicio {
+            display: inline-block;
+            background-color: #1e4b8a;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 26px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .btn-inicio:hover {
+            background-color: #153666;
+        }
+
+        footer {
+            background-color: #0b0c10;
+            color: #cccccc;
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+        }
+
+        footer span {
+            color: #d4af37;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-box">IA</div>
+            <div class="brand-name">Ingenieros Asociados <span>CITEC S.A.S.</span></div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="civil.html">Civil</a></li>
+                <li><a href="industrial.html">Industrial</a></li>
+                <li><a href="agricola.html">Agrícola</a></li>
+                <li><a href="alimentos.html" class="active">Alimentos</a></li>
+                <li><a href="mecanica.html">Mecánica</a></li>
+                <li><a href="clientes.html">Clientes</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="pqrs.html">P.Q.R.S</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            <h1>¡Bienvenido a la Ingeniería del Futuro!</h1>
+            <h2>Servicios de Ingeniería de Alimentos</h2>
+            <p class="intro">
+                En <strong>Ingenieros Asociados CITEC S.A.S.</strong> garantizamos la inocuidad, transformación eficiente y calidad nutricional en toda la cadena de producción alimentaria bajo estrictos estándares sanitarios.
+            </p>
+
+            <div class="services-list">
+                <div class="service-item">
+                    <h3>1. Aseguramiento de Calidad e Inocuidad (BPM y HACCP)</h3>
+                    <p>Implementación de Buenas Prácticas de Manufactura, sistemas HACCP y cumplimiento de normatividad sanitaria vigente (INVIMA).</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>2. Diseño de Plantas y Líneas de Procesamiento</h3>
+                    <p>Planeación sanitaria de instalaciones industriales, selección de maquinaria alimentaria y optimización de flujos de producción.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>3. Desarrollo e Innovación de Productos Alimenticios</h3>
+                    <p>Formulación de nuevos alimentos, estudios de vida útil, rotulado nutricional y mejora de propiedades sensoriales y funcionales.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>4. Conservación, Empaque y Cadena de Frío</h3>
+                    <p>Tecnologías de preservación térmica, selección de empaques inteligentes y control riguroso de almacenamiento refrigerado.</p>
+                </div>
+            </div>
+
+            <a href="index.html" class="btn-inicio">&larr; Volver al Inicio</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Ingenieros Asociados <span>CITEC S.A.S.</span> Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
