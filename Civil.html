@@ -2,24 +2,41 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Inicio - I.A. CITEC Civil<S class="A S"></S></title>
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ingeniería Civil - CITEC S.A.S.</title>
-    <link rel="stylesheet" href="css/styles.css">      
+    <link rel="icon" href="Logo.png" type="image/png">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font-family: Arial, sans-serif; background-color: #f4f6f9; }
+        .main-header { background-color: #111; color: #fff; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .logo-container { display: flex; align-items: center; gap: 12px; }
+        .logo-text { font-weight: bold; font-size: 18px; color: #fff; }
+        .nav-bar ul { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; flex-wrap: wrap; }
+        .nav-bar a { color: #fff; text-decoration: none; font-size: 14px; }
+        .nav-bar a.active, .nav-bar a:hover { color: rgb(225, 223, 93); font-weight: bold; }
+        .container { flex: 1; display: flex; flex-direction: column; padding: 40px 20px 20px 20px; }
+        .services-section { max-width: 900px; width: 100%; margin: 0 auto; background: #ffffff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.06); box-sizing: border-box; }
+        .services-grid { display: flex; flex-direction: column; gap: 18px; }
+        .service-card { background: #f9f9f9; padding: 20px; border-left: 5px solid #225a99; border-radius: 5px; text-align: left; }
+        .btn-primary { display: inline-block; background-color: #225a99; color: #fff; padding: 10px 22px; text-decoration: none; border-radius: 5px; font-size: 14px; font-weight: bold; }
+        .btn-primary:hover { background-color: #194373; }
+        .btn-login { display: inline-block; background-color: #111; color: rgb(225, 223, 93); padding: 10px 24px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 14px; }
+        .btn-login:hover { background-color: #225a99; color: #fff; }
+        footer { background-color: #111; color: #fff; text-align: center; padding: 20px; font-size: 14px; width: 100%; box-sizing: border-box; }
+    </style>
 </head>
 <body>
 
-    <!-- Encabezado / Navegación (Se mantiene idéntico para consistencia) -->
+    <!-- Encabezado / Navegación Uniforme -->
     <header class="main-header">
         <div class="logo-container">
-            <img src="Logo.png" alt="Ingenieros Asociados CITEC S.A.S." width="50px" height="50px">    
-            <span class="logo-text">Ingenieros Asociados <span style="font-size: 50%; color: rgb(225, 223, 93);">CITEC S.A.S.</span></span>
+            <img src="Logo.png" alt="CITEC S.A.S." width="50" height="50">    
+            <span class="logo-text">Ingenieros Asociados <span style="font-size: 65%; color: rgb(225, 223, 93);">CITEC S.A.S.</span></span>
         </div>
         <nav class="nav-bar">
             <ul>
-                <li><a href="inicio.html">Inicio</a></li>
-                <li><a href="civil.html">Civil</a></li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="civil.html" class="active">Civil</a></li>
                 <li><a href="Industrial.html">Industrial</a></li>
                 <li><a href="Agricola.html">Agrícola</a></li>
                 <li><a href="Alimentos.html">Alimentos</a></li>
@@ -31,93 +48,79 @@
         </nav>
     </header>
 
-   <!-- Contenido de Servicios de Ingeniería Civil -->
+    <!-- Contenido de Servicios de Ingeniería Civil -->
     <main class="container">
         <section class="services-section">
 
-            <h1 style="font-size: 28px; color: #000; font-weight: bold; margin-bottom: 2px; text-align: center;">
-                ¡Bienvenido a la Ingeniería del futuro!
+            <h1 style="font-size: 28px; color: #000; font-weight: bold; margin: 0 0 5px 0; text-align: center;">
+                ¡Bienvenido a la Ingeniería del Futuro!
             </h1>
 
-            <h2 style="font-size: 20px; color: #225a99; font-weight: bold; margin-top: 5px; margin-bottom: 10px; text-align: center;">
+            <h2 style="font-size: 20px; color: #225a99; font-weight: bold; margin: 0 0 18px 0; text-align: center;">
                 Servicios de Ingeniería Civil
             </h2>
 
-            <p style="font-size: 20px; color: #333; margin-bottom: 30px;">
-                En *Ingenieros Asociados CITEC S.A.S.* ofrecemos soluciones integrales en consultoría, diseño, planeación y ejecución de obras civiles, garantizando los más altos estándares de calidad y seguridad.
+            <p style="font-size: 16px; color: #333; margin-bottom: 28px; text-align: center; line-height: 1.6;">
+                En <strong>Ingenieros Asociados CITEC S.A.S.</strong> ofrecemos soluciones integrales en consultoría, diseño, planeación y ejecución de obras civiles, garantizando los más altos estándares de calidad y seguridad.
             </p>
 
-            <!-- Cuadrícula o lista de servicios específicos -->
-            <div class="services-grid" style="display: flex; flex-direction: column; gap: 20px;">
+            <!-- Lista de servicios específicos -->
+            <div class="services-grid">
                 
-                <div class="service-card" style="background: #f9f9f9; padding: 20px; border-left: 5px solid #225a99; border-radius: 4px;">
-                  
-                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin-bottom: 5px;">
+                <div class="service-card">
+                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin: 0 0 6px 0;">
                         1. Consultoría y Diseño Estructural
                     </h3>
-                  
-                    <p style="font-size: 14px; color: #555;">
+                    <p style="font-size: 14px; color: #555; margin: 0; line-height: 1.5;">
                         Cálculo y diseño sismorresistente de edificaciones residenciales, comerciales e industriales bajo la normativa vigente.
                     </p>
-
                 </div>
 
-                <div class="service-card" style="background: #f9f9f9; padding: 20px; border-left: 5px solid #225a99; border-radius: 4px;">
-                   
-                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin-bottom: 5px;">
+                <div class="service-card">
+                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin: 0 0 6px 0;">
                         2. Construcción y Remodelación de Obras
                     </h3>
-
-                    <p style="font-size: 14px; color: #555;">
+                    <p style="font-size: 14px; color: #555; margin: 0; line-height: 1.5;">
                         Ejecución física de proyectos de edificación, mantenimiento de infraestructura, acabados y reformas estructurales.
                     </p>
-
                 </div>
 
-                <div class="service-card" style="background: #f9f9f9; padding: 20px; border-left: 5px solid #225a99; border-radius: 4px;">
-                  
-                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin-bottom: 5px;">
+                <div class="service-card">
+                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin: 0 0 6px 0;">
                         3. Interventoría y Supervisión Técnica
                     </h3>
-
-                    <p style="font-size: 14px; color: #555;">
+                    <p style="font-size: 14px; color: #555; margin: 0; line-height: 1.5;">
                         Control riguroso de calidad, presupuestos y cronogramas en obras para asegurar el cumplimiento fiel de los diseños.
                     </p>
-
                 </div>
 
-                <div class="service-card" style="background: #f9f9f9; padding: 20px; border-left: 5px solid #225a99; border-radius: 4px;">
-                 
-                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin-bottom: 5px;">
+                <div class="service-card">
+                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin: 0 0 6px 0;">
                         4. Estudios de Suelos y Topografía
                     </h3>
-
-                    <p style="font-size: 14px; color: #555;">
+                    <p style="font-size: 14px; color: #555; margin: 0; line-height: 1.5;">
                         Análisis geotécnico del terreno y levantamientos topográficos detallados indispensables para el inicio seguro de cualquier construcción.
                     </p>
-
                 </div>
 
             </div>
 
-            <!-- Botón de acción para regresar o cotizar -->
-            <div style="margin-top: 30px; text-align: left;">
-              
-                <a href="inicio.html" class="btn-primary" style="text-decoration: none; padding: 10px 20px; background-color: #225a99; color: white; border-radius: 4px; display: inline-block;">
-                    Volver al Inicio
-                </a>
-
+            <!-- Botón de regreso al inicio -->
+            <div style="margin-top: 28px; text-align: center;">
+                <a href="index.html" class="btn-primary">← Volver al Inicio</a>
             </div>
 
         </section>
 
+        <!-- Botón de regreso al login centrado antes del pie de página -->
+        <div style="margin-top: auto; padding-top: 35px; text-align: center;">
+            <a href="login.html" class="btn-login">← Volver al login</a>
+        </div>
     </main>
 
-<a href="Ingenieros Asociados. CITEC.html">Volver al login</a>
-
     <!-- Pie de página -->
-    <footer style="text-align: center; padding: 20px 0; margin-top: 40px; border-top: 1px solid #ddd; font-size: 14px;">
-        © 2026 Ingenieros Asociados <span style="font-size: 50%; color: rgb(225, 223, 93);">CITEC S.A.S.</span>. Todos los derechos reservados.
+    <footer>
+        © 2026 Ingenieros Asociados <span style="font-size: 65%; color: rgb(225, 223, 93);">CITEC S.A.S.</span>. Todos los derechos reservados.
     </footer>
 
 </body>
