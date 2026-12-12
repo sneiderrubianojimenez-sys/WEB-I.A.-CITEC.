@@ -3,124 +3,241 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ingeniería Civil - CITEC S.A.S.</title>
-    <link rel="icon" href="Logo.png" type="image/png">
-    <link rel="stylesheet" href="css/styles.css">
+    <title>Ingeniería Industrial - CITEC S.A.S.</title>
     <style>
-        body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font-family: Arial, sans-serif; background-color: #f4f6f9; }
-        .main-header { background-color: #111; color: #fff; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
-        .logo-container { display: flex; align-items: center; gap: 12px; }
-        .logo-text { font-weight: bold; font-size: 18px; color: #fff; }
-        .nav-bar ul { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; flex-wrap: wrap; }
-        .nav-bar a { color: #fff; text-decoration: none; font-size: 14px; }
-        .nav-bar a.active, .nav-bar a:hover { color: rgb(225, 223, 93); font-weight: bold; }
-        .container { flex: 1; display: flex; flex-direction: column; padding: 40px 20px 20px 20px; }
-        .services-section { max-width: 900px; width: 100%; margin: 0 auto; background: #ffffff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.06); box-sizing: border-box; }
-        .services-grid { display: flex; flex-direction: column; gap: 18px; }
-        .service-card { background: #f9f9f9; padding: 20px; border-left: 5px solid #225a99; border-radius: 5px; text-align: left; }
-        .btn-primary { display: inline-block; background-color: #225a99; color: #fff; padding: 10px 22px; text-decoration: none; border-radius: 5px; font-size: 14px; font-weight: bold; }
-        .btn-primary:hover { background-color: #194373; }
-        .btn-login { display: inline-block; background-color: #111; color: rgb(225, 223, 93); padding: 10px 24px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 14px; }
-        .btn-login:hover { background-color: #225a99; color: #fff; }
-        footer { background-color: #111; color: #fff; text-align: center; padding: 20px; font-size: 14px; width: 100%; box-sizing: border-box; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Barra de navegación superior */
+        header {
+            background-color: #0b0c10;
+            color: #ffffff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-box {
+            background-color: #ffffff;
+            color: #0b0c10;
+            font-weight: bold;
+            padding: 6px 10px;
+            font-size: 16px;
+            border-radius: 3px;
+        }
+
+        .brand-name {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .brand-name span {
+            color: #d4af37;
+            font-size: 13px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover, nav a.active {
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        /* Contenedor Principal */
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 850px;
+            padding: 40px 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        .card h1 {
+            color: #111827;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .card h2 {
+            color: #1e4b8a;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .card p.intro {
+            color: #4b5563;
+            font-size: 14px;
+            line-height: 1.6;
+            max-width: 680px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* Lista de Servicios */
+        .services-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            text-align: left;
+            margin-bottom: 35px;
+        }
+
+        .service-item {
+            background-color: #f8fafc;
+            border-left: 4px solid #1e4b8a;
+            padding: 18px 22px;
+            border-radius: 6px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .service-item:hover {
+            transform: translateX(4px);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .service-item h3 {
+            color: #1e4b8a;
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+
+        .service-item p {
+            color: #555;
+            font-size: 13.5px;
+            line-height: 1.4;
+        }
+
+        /* Botón Volver al Inicio */
+        .btn-inicio {
+            display: inline-block;
+            background-color: #1e4b8a;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 26px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .btn-inicio:hover {
+            background-color: #153666;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #0b0c10;
+            color: #cccccc;
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+        }
+
+        footer span {
+            color: #d4af37;
+        }
     </style>
 </head>
 <body>
 
-    <!-- Encabezado / Navegación Uniforme -->
-    <header class="main-header">
+    <header>
         <div class="logo-container">
-            <img src="Logo.png" alt="CITEC S.A.S." width="50" height="50">    
-            <span class="logo-text">Ingenieros Asociados <span style="font-size: 65%; color: rgb(225, 223, 93);">CITEC S.A.S.</span></span>
+            <div class="logo-box">IA</div>
+            <div class="brand-name">Ingenieros Asociados <span>CITEC S.A.S.</span></div>
         </div>
-        <nav class="nav-bar">
+        <nav>
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="civil.html" class="active">Civil</a></li>
-                <li><a href="Industrial.html">Industrial</a></li>
-                <li><a href="Agricola.html">Agrícola</a></li>
-                <li><a href="Alimentos.html">Alimentos</a></li>
-                <li><a href="Mecanica.html">Mecánica</a></li>    
-                <li><a href="Clientes.html">Clientes</a></li>    
-                <li><a href="Proyectos.html">Proyectos</a></li>  
-                <li><a href="P.Q.R.S.html">P.Q.R.S.</a></li>                    
-            </ul>             
+                <li><a href="civil.html">Civil</a></li>
+                <li><a href="industrial.html" class="active">Industrial</a></li>
+                <li><a href="agricola.html">Agrícola</a></li>
+                <li><a href="alimentos.html">Alimentos</a></li>
+                <li><a href="mecánica.html">Mecánica</a></li>
+                <li><a href="clientes.html">Clientes</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="pqrs.html">P.Q.R.S</a></li>
+            </ul>
         </nav>
     </header>
 
-    <!-- Contenido de Servicios de Ingeniería Civil -->
-    <main class="container">
-        <section class="services-section">
-
-            <h1 style="font-size: 28px; color: #000; font-weight: bold; margin: 0 0 5px 0; text-align: center;">
-                ¡Bienvenido a la Ingeniería del Futuro!
-            </h1>
-
-            <h2 style="font-size: 20px; color: #225a99; font-weight: bold; margin: 0 0 18px 0; text-align: center;">
-                Servicios de Ingeniería Civil
-            </h2>
-
-            <p style="font-size: 16px; color: #333; margin-bottom: 28px; text-align: center; line-height: 1.6;">
-                En <strong>Ingenieros Asociados CITEC S.A.S.</strong> ofrecemos soluciones integrales en consultoría, diseño, planeación y ejecución de obras civiles, garantizando los más altos estándares de calidad y seguridad.
+    <main>
+        <div class="card">
+            <h1>¡Bienvenido a la Ingeniería del Futuro!</h1>
+            <h2>Servicios de Ingeniería Industrial</h2>
+            <p class="intro">
+                En <strong>Ingenieros Asociados CITEC S.A.S.</strong> ofrecemos soluciones estratégicas en optimización de procesos, logística y gestión de calidad para maximizar la productividad y competitividad de tu empresa.
             </p>
 
-            <!-- Lista de servicios específicos -->
-            <div class="services-grid">
-                
-                <div class="service-card">
-                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin: 0 0 6px 0;">
-                        1. Consultoría y Diseño Estructural
-                    </h3>
-                    <p style="font-size: 14px; color: #555; margin: 0; line-height: 1.5;">
-                        Cálculo y diseño sismorresistente de edificaciones residenciales, comerciales e industriales bajo la normativa vigente.
-                    </p>
+            <div class="services-list">
+                <div class="service-item">
+                    <h3>1. Optimización y Automatización de Procesos</h3>
+                    <p>Análisis de tiempos y movimientos, mejora continua (Lean Manufacturing) e implementación de tecnologías para aumentar la eficiencia operativa.</p>
                 </div>
 
-                <div class="service-card">
-                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin: 0 0 6px 0;">
-                        2. Construcción y Remodelación de Obras
-                    </h3>
-                    <p style="font-size: 14px; color: #555; margin: 0; line-height: 1.5;">
-                        Ejecución física de proyectos de edificación, mantenimiento de infraestructura, acabados y reformas estructurales.
-                    </p>
+                <div class="service-item">
+                    <h3>2. Gestión Logística y Cadena de Suministro</h3>
+                    <p>Diseño de redes de distribución, control inteligente de inventarios y planificación estratégica de compras y almacenamiento.</p>
                 </div>
 
-                <div class="service-card">
-                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin: 0 0 6px 0;">
-                        3. Interventoría y Supervisión Técnica
-                    </h3>
-                    <p style="font-size: 14px; color: #555; margin: 0; line-height: 1.5;">
-                        Control riguroso de calidad, presupuestos y cronogramas en obras para asegurar el cumplimiento fiel de los diseños.
-                    </p>
+                <div class="service-item">
+                    <h3>3. Seguridad Industrial y Salud en el Trabajo (SG-SST)</h3>
+                    <p>Evaluación de riesgos laborales, diseño de planes de prevención y cumplimiento estricto de la normativa vigente de seguridad industrial.</p>
                 </div>
 
-                <div class="service-card">
-                    <h3 style="font-size: 18px; font-weight: bold; color: #225a99; margin: 0 0 6px 0;">
-                        4. Estudios de Suelos y Topografía
-                    </h3>
-                    <p style="font-size: 14px; color: #555; margin: 0; line-height: 1.5;">
-                        Análisis geotécnico del terreno y levantamientos topográficos detallados indispensables para el inicio seguro de cualquier construcción.
-                    </p>
+                <div class="service-item">
+                    <h3>4. Gestión de Calidad y Productividad</h3>
+                    <p>Implementación de sistemas de gestión bajo normas ISO, control estadístico de procesos y auditorías técnicas para garantizar la excelencia.</p>
                 </div>
-
             </div>
 
-            <!-- Botón de regreso al inicio -->
-            <div style="margin-top: 28px; text-align: center;">
-                <a href="index.html" class="btn-primary">← Volver al Inicio</a>
-            </div>
-
-        </section>
-
-        <!-- Botón de regreso al login centrado antes del pie de página -->
-        <div style="margin-top: auto; padding-top: 35px; text-align: center;">
-            <a href="login.html" class="btn-login">← Volver al login</a>
+            <a href="index.html" class="btn-inicio">&larr; Volver al Inicio</a>
         </div>
     </main>
 
-    <!-- Pie de página -->
     <footer>
-        © 2026 Ingenieros Asociados <span style="font-size: 65%; color: rgb(225, 223, 93);">CITEC S.A.S.</span>. Todos los derechos reservados.
+        &copy; 2026 Ingenieros Asociados <span>CITEC S.A.S.</span> Todos los derechos reservados
     </footer>
 
 </body>
