@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>I.A. Industrial - CITEC</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f4f6f9; }
+        .card { background: white; padding: 20px; border-radius: 8px; max-width: 500px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        input, button { width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box; }
+        button { background: #0056b3; color: white; border: none; cursor: pointer; font-weight: bold; }
+        .resultado { margin-top: 15px; font-weight: bold; padding: 10px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Monitor Inteligente de Maquinaria</h2>
+    <p>Ingresa los datos de operación para evaluar el estado del equipo:</p>
+    
+    <label>Temperatura del motor (°C):</label>
+    <input type="number" id="temp" placeholder="Ej. 75">
+
+    <label>Horas de operación continua:</label>
+    <input type="number" id="horas" placeholder="Ej. 120">
+
+    <button onclick="evaluarMaquina()">Analizar con Algoritmo</button>
+    <div id="salida" class="resultado"></div>
+</div>
+
+<script>
+function evaluarMaquina() {
+    const temp = parseFloat(document.getElementById('temp').value);
+    const horas = parseFloat(document.getElementById('horas').value);
+    const salida = document.getElementById('salida');
+
+    if (isNaN(temp) || isNaN(horas)) {
+        salida.innerText = "Por favor, ingresa valores numéricos válidos.";
+        salida.style.background = "#fff3cd";
+        return;
+    }
+
+    // Algoritmo de clasificación de riesgo industrial
+    let indiceRiesgo = (temp * 0.6) + (horas * 0.2);
+
+    if (temp > 90 || indiceRiesgo > 85) {
+        salida.innerText = `ALERTA CRÍTICA (Índice: ${indiceRiesgo.toFixed(1)}): Detener equipo para mantenimiento inmediato.`;
+        salida.style.background = "#f8d7da";
+        salida.style.color = "#721c24";
+    } else if (temp > 70 || indiceRiesgo > 60) {
+        salida.innerText = `PRECAUCIÓN (Índice: ${indiceRiesgo.toFixed(1)}): Programar revisión preventiva.`;
+        salida.style.background = "#fff3cd";
+        salida.style.color = "#856404";
+    } else {
+        salida.innerText = `OPERACIÓN ÓPTIMA (Índice: ${indiceRiesgo.toFixed(1)}): Parámetros normales.`;
+        salida.style.background = "#d4edda";
+        salida.style.color = "#155724";
+    }
+}
+</script>
+
+</body>
+</html>
