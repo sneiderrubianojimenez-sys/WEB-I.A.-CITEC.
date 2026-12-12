@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P.Q.R.S. - CITEC S.A.S.</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f0f2f5; color: #333; display: flex; flex-direction: column; min-height: 100vh; }
+        header { background-color: #0b0c10; color: #fff; padding: 14px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .logo-container { display: flex; align-items: center; gap: 12px; }
+        .logo-box { background: #fff; color: #0b0c10; font-weight: 800; padding: 6px 10px; font-size: 16px; border-radius: 3px; border: 1px solid #d4af37; }
+        .brand-name { font-size: 16px; font-weight: 600; }
+        .brand-name span { color: #d4af37; font-size: 13px; }
+        nav ul { list-style: none; display: flex; gap: 18px; flex-wrap: wrap; }
+        nav a { color: #e0e0e0; text-decoration: none; font-size: 14px; transition: color 0.3s; }
+        nav a:hover, nav a.active { color: #d4af37; font-weight: bold; }
+        main { flex: 1; display: flex; justify-content: center; align-items: center; padding: 40px 20px; }
+        .card { background: #fff; width: 100%; max-width: 750px; padding: 40px 50px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: center; }
+        .card h1 { color: #111827; font-size: 28px; margin-bottom: 8px; }
+        .card h2 { color: #1e4b8a; font-size: 18px; font-weight: 600; margin-bottom: 15px; }
+        .card p.intro { color: #4b5563; font-size: 14px; line-height: 1.6; margin-bottom: 25px; }
+        
+        form { text-align: left; display: flex; flex-direction: column; gap: 15px; margin-bottom: 30px; }
+        .form-group { display: flex; flex-direction: column; gap: 5px; }
+        label { font-size: 13.5px; font-weight: 600; color: #1f2937; }
+        input, select, textarea { padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; outline: none; }
+        input:focus, select:focus, textarea:focus { border-color: #1e4b8a; }
+        .btn-submit { background: #1e4b8a; color: #fff; border: none; padding: 12px; border-radius: 6px; font-size: 14px; font-weight: 600; cursor: pointer; transition: background 0.3s; }
+        .btn-submit:hover { background: #153666; }
+        #mensajeConfirmacion { display: none; background: #d4edda; color: #155724; padding: 12px; border-radius: 6px; font-size: 13.5px; text-align: center; font-weight: 600; }
+
+        .btn-inicio { display: inline-block; background: #0b0c10; color: #d4af37; border: 1px solid #d4af37; text-decoration: none; padding: 10px 24px; border-radius: 6px; font-size: 14px; font-weight: 600; transition: all 0.3s; }
+        .btn-inicio:hover { background: #d4af37; color: #0b0c10; }
+        footer { background-color: #0b0c10; color: #ccc; text-align: center; padding: 15px; font-size: 12px; }
+        footer span { color: #d4af37; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="logo-box">IA</div>
+            <div class="brand-name">Ingenieros Asociados <span>CITEC S.A.S.</span></div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="civil.html">Civil</a></li>
+                <li><a href="industrial.html">Industrial</a></li>
+                <li><a href="agricola.html">Agrícola</a></li>
+                <li><a href="alimentos.html">Alimentos</a></li>
+                <li><a href="mecanica.html">Mecánica</a></li>
+                <li><a href="clientes.html">Clientes</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="pqrs.html" class="active">P.Q.R.S.</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            <h1>Atención al Ciudadano y Clientes</h1>
+            <h2>Sistema de P.Q.R.S.</h2>
+            <p class="intro">Tu opinión es fundamental para nuestra mejora continua. Registra aquí tus Peticiones, Quejas, Reclamos o Sugerencias.</p>
+
+            <form id="formPqrs" onsubmit="enviarPqrs(event)">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo o Empresa:</label>
+                    <input type="text" id="nombre" required placeholder="Ej. Juan Pérez / Empresa S.A.S.">
+                </div>
+                <div class="form-group">
+                    <label for="correo">Correo electrónico de contacto:</label>
+                    <input type="email" id="correo" required placeholder="ejemplo@correo.com">
+                </div>
+                <div class="form-group">
+                    <label for="tipo">Tipo de solicitud:</label>
+                    <select id="tipo" required>
+                        <option value="">Seleccione una opción...</option>
+                        <option value="Petición">Petición / Cotización de Servicio</option>
+                        <option value="Queja">Queja</option>
+                        <option value="Reclamo">Reclamo</option>
+                        <option value="Sugerencia">Sugerencia</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Detalle de su solicitud:</label>
+                    <textarea id="mensaje" rows="4" required placeholder="Describa brevemente su solicitud..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Solicitud</button>
+                <div id="mensajeConfirmacion">¡Solicitud radicada con éxito! Nuestro equipo de CITEC S.A.S. te responderá pronto.</div>
+            </form>
+
+            <a href="index.html" class="btn-inicio">&larr; Volver al Inicio</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Ingenieros Asociados <span>CITEC S.A.S.</span> Todos los derechos reservados.
+    </footer>
+
+    <script>
+        function enviarPqrs(event) {
+            event.preventDefault();
+            document.getElementById('mensajeConfirmacion').style.display = 'block';
+            document.getElementById('formPqrs').reset();
+        }
+    </script>
+</body>
+</html>
