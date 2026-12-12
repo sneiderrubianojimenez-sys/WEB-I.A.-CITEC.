@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CapsShop 5G - Industrial</title>
+    <style>
+        /* Estilos Base de la Plantilla */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e6eb6e; /* Fondo verdoso/amarillo de tu diseño */
+        }
+        header {
+            background-color: #111;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        /* Ajuste solicitado para la letra G (mitad de tamaño) */
+        .logo span.letter-g, h1 span.letter-g {
+            font-size: 0.5em; 
+            vertical-align: middle;
+        }
+        nav a {
+            color: #ccc;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+        nav a.active {
+            color: #e6eb6e;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        .welcome-text {
+            flex: 1;
+        }
+        .welcome-text h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #111;
+        }
+        .welcome-text p {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        /* Grid de Catálogos / Productos */
+        .catalog-grid {
+            flex: 2;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .card h3 {
+            font-size: 16px;
+            margin: 15px 0;
+            color: #111;
+        }
+        .btn-catalog {
+            background-color: #1a5276;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+        }
+        footer {
+            background-color: #111;
+            color: #888;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 12px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado idéntico a la plantilla principal -->
+    <header>
+        <div class="logo">CapsShop 5<span class="letter-g">G</span></div>
+        <nav>
+            <a href="Inicio.html">Inicio</a>
+            <a href="Industrial.html" class="active">Industrial</a>
+            <a href="Agricola.html">Agrícola</a>
+            <a href="Alimentos.html">Alimentos</a>
+            <a href="Mecanica.html">Mecánica</a>
+        </nav>
+    </header>
+
+    <!-- Contenido específico de la rama Industrial -->
+    <main class="container">
+        <div class="welcome-text">
+            <h1>Línea Industrial 5<span class="letter-g">G</span></h1>
+            <p>Explora nuestro catálogo de soluciones, implementos y ropa de trabajo pesada para el sector industrial. Diseños robustos con la máxima durabilidad.</p>
+        </div>
+
+        <!-- Espacio listo para colocar los productos industriales -->
+        <div class="catalog-grid">
+            <div class="card">
+                <div>🛠️</div>
+                <h3>EPP y Seguridad</h3>
+                <a href="#" class="btn-catalog">Ver Catálogo</a>
+            </div>
+            <div class="card">
+                <div>🥾</div>
+                <h3>Calzado Industrial</h3>
+                <a href="#" class="btn-catalog">Ver Catálogo</a>
+            </div>
+            <div class="card">
+                <div>🦺</div>
+                <h3>Overoles y Uniformes</h3>
+                <a href="#" class="btn-catalog">Ver Catálogo</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        © 2026 CapsShop 5G. Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
