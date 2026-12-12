@@ -5,178 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ingeniería Agrícola - CITEC S.A.S.</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-
-        body {
-            background-color: #f0f2f5;
-            color: #333;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        header {
-            background-color: #0b0c10;
-            color: #ffffff;
-            padding: 15px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-
-        .logo-container {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .logo-box {
-            background-color: #ffffff;
-            color: #0b0c10;
-            font-weight: bold;
-            padding: 6px 10px;
-            font-size: 16px;
-            border-radius: 3px;
-        }
-
-        .brand-name {
-            font-size: 16px;
-            font-weight: 600;
-        }
-
-        .brand-name span {
-            color: #d4af37;
-            font-size: 13px;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 18px;
-            flex-wrap: wrap;
-        }
-
-        nav a {
-            color: #e0e0e0;
-            text-decoration: none;
-            font-size: 14px;
-            transition: color 0.3s;
-        }
-
-        nav a:hover, nav a.active {
-            color: #d4af37;
-            font-weight: bold;
-        }
-
-        main {
-            flex: 1;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 40px 20px;
-        }
-
-        .card {
-            background-color: #ffffff;
-            width: 100%;
-            max-width: 850px;
-            padding: 40px 50px;
-            border-radius: 10px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-            text-align: center;
-        }
-
-        .card h1 {
-            color: #111827;
-            font-size: 28px;
-            margin-bottom: 8px;
-        }
-
-        .card h2 {
-            color: #1e4b8a;
-            font-size: 18px;
-            font-weight: 600;
-            margin-bottom: 18px;
-        }
-
-        .card p.intro {
-            color: #4b5563;
-            font-size: 14px;
-            line-height: 1.6;
-            max-width: 680px;
-            margin: 0 auto 30px auto;
-        }
-
-        .services-list {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            text-align: left;
-            margin-bottom: 35px;
-        }
-
-        .service-item {
-            background-color: #f8fafc;
-            border-left: 4px solid #1e4b8a;
-            padding: 18px 22px;
-            border-radius: 6px;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        .service-item:hover {
-            transform: translateX(4px);
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-        }
-
-        .service-item h3 {
-            color: #1e4b8a;
-            font-size: 16px;
-            margin-bottom: 6px;
-        }
-
-        .service-item p {
-            color: #555;
-            font-size: 13.5px;
-            line-height: 1.4;
-        }
-
-        .btn-inicio {
-            display: inline-block;
-            background-color: #1e4b8a;
-            color: #ffffff;
-            text-decoration: none;
-            padding: 12px 26px;
-            border-radius: 6px;
-            font-size: 14px;
-            font-weight: 600;
-            transition: background-color 0.3s;
-        }
-
-        .btn-inicio:hover {
-            background-color: #153666;
-        }
-
-        footer {
-            background-color: #0b0c10;
-            color: #cccccc;
-            text-align: center;
-            padding: 15px;
-            font-size: 12px;
-        }
-
-        footer span {
-            color: #d4af37;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f0f2f5; color: #333; display: flex; flex-direction: column; min-height: 100vh; }
+        header { background-color: #0b0c10; color: #fff; padding: 14px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .logo-container { display: flex; align-items: center; gap: 12px; }
+        .logo-box { background: #fff; color: #0b0c10; font-weight: 800; padding: 6px 10px; font-size: 16px; border-radius: 3px; border: 1px solid #d4af37; }
+        .brand-name { font-size: 16px; font-weight: 600; }
+        .brand-name span { color: #d4af37; font-size: 13px; }
+        nav ul { list-style: none; display: flex; gap: 18px; flex-wrap: wrap; }
+        nav a { color: #e0e0e0; text-decoration: none; font-size: 14px; transition: color 0.3s; }
+        nav a:hover, nav a.active { color: #d4af37; font-weight: bold; }
+        main { flex: 1; display: flex; justify-content: center; align-items: center; padding: 40px 20px; }
+        .card { background: #fff; width: 100%; max-width: 850px; padding: 40px 50px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: center; }
+        .card h1 { color: #111827; font-size: 28px; margin-bottom: 8px; }
+        .card h2 { color: #1e4b8a; font-size: 18px; font-weight: 600; margin-bottom: 18px; }
+        .card p.intro { color: #4b5563; font-size: 14px; line-height: 1.6; max-width: 680px; margin: 0 auto 30px auto; }
+        .services-list { display: flex; flex-direction: column; gap: 15px; text-align: left; margin-bottom: 35px; }
+        .service-item { background: #f8fafc; border-left: 4px solid #1e4b8a; padding: 18px 22px; border-radius: 6px; }
+        .service-item h3 { color: #1e4b8a; font-size: 16px; margin-bottom: 6px; }
+        .service-item p { color: #555; font-size: 13.5px; line-height: 1.4; }
+        .btn-inicio { display: inline-block; background: #1e4b8a; color: #fff; text-decoration: none; padding: 12px 26px; border-radius: 6px; font-size: 14px; font-weight: 600; transition: background 0.3s; }
+        .btn-inicio:hover { background: #153666; }
+        footer { background-color: #0b0c10; color: #ccc; text-align: center; padding: 15px; font-size: 12px; }
+        footer span { color: #d4af37; }
     </style>
 </head>
 <body>
-
     <header>
         <div class="logo-container">
             <div class="logo-box">IA</div>
@@ -192,7 +46,7 @@
                 <li><a href="mecanica.html">Mecánica</a></li>
                 <li><a href="clientes.html">Clientes</a></li>
                 <li><a href="proyectos.html">Proyectos</a></li>
-                <li><a href="pqrs.html">P.Q.R.S</a></li>
+                <li><a href="pqrs.html">P.Q.R.S.</a></li>
             </ul>
         </nav>
     </header>
@@ -201,32 +55,25 @@
         <div class="card">
             <h1>¡Bienvenido a la Ingeniería del Futuro!</h1>
             <h2>Servicios de Ingeniería Agrícola</h2>
-            <p class="intro">
-                En <strong>Ingenieros Asociados CITEC S.A.S.</strong> aplicamos ciencia y tecnología sostenible al campo, optimizando el uso de recursos hídricos, suelos e infraestructura agroindustrial.
-            </p>
-
+            <p class="intro">En <strong>Ingenieros Asociados CITEC S.A.S.</strong> aplicamos tecnología sostenible al campo, optimizando el uso de recursos hídricos, suelos e infraestructura agroindustrial.</p>
             <div class="services-list">
                 <div class="service-item">
                     <h3>1. Sistemas de Riego y Drenaje Tecnificado</h3>
-                    <p>Diseño, instalación y automatización de redes de riego por goteo y aspersión para maximizar la eficiencia hídrica de los cultivos.</p>
+                    <p>Diseño, instalación y automatización de redes de riego por goteo y aspersión para maximizar la eficiencia hídrica.</p>
                 </div>
-
                 <div class="service-item">
                     <h3>2. Mecanización y Maquinaria Agrícola</h3>
-                    <p>Selección, adaptación y mantenimiento de equipos agrícolas para optimizar las labores de preparación de suelos, siembra y cosecha.</p>
+                    <p>Selección, adaptación y mantenimiento de equipos para optimizar labores de preparación de suelos, siembra y cosecha.</p>
                 </div>
-
                 <div class="service-item">
                     <h3>3. Construcciones Rurales e Infraestructura</h3>
-                    <p>Diseño y edificación de invernaderos, centros de acopio, silos de almacenamiento y vías terciarias para el sector agropecuario.</p>
+                    <p>Diseño de invernaderos, centros de acopio, silos de almacenamiento y adecuación de vías terciarias agropecuarias.</p>
                 </div>
-
                 <div class="service-item">
                     <h3>4. Manejo Sostenible de Suelos y Agricultura de Precisión</h3>
-                    <p>Evaluación agroclimática, monitoreo con sensores y conservación de cuencas para incrementar la productividad sin degradar el ecosistema.</p>
+                    <p>Evaluación agroclimática, monitoreo con sensores y conservación de cuencas para incrementar la productividad.</p>
                 </div>
             </div>
-
             <a href="index.html" class="btn-inicio">&larr; Volver al Inicio</a>
         </div>
     </main>
@@ -234,6 +81,5 @@
     <footer>
         &copy; 2026 Ingenieros Asociados <span>CITEC S.A.S.</span> Todos los derechos reservados.
     </footer>
-
 </body>
 </html>
