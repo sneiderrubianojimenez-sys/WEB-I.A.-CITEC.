@@ -3,21 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acceso a I.A. CITEC S.A.S.</title>
-    <link rel="icon" href="Logo.png" type="imagen/png">
-    <link rel="stylesheet" href="css/styles.css">
-
+    <title>Proyectos - CITEC S.A.S.</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f0f2f5; color: #333; display: flex; flex-direction: column; min-height: 100vh; }
+        header { background-color: #0b0c10; color: #fff; padding: 14px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .logo-container { display: flex; align-items: center; gap: 12px; }
+        .logo-box { background: #fff; color: #0b0c10; font-weight: 800; padding: 6px 10px; font-size: 16px; border-radius: 3px; border: 1px solid #d4af37; }
+        .brand-name { font-size: 16px; font-weight: 600; }
+        .brand-name span { color: #d4af37; font-size: 13px; }
+        nav ul { list-style: none; display: flex; gap: 18px; flex-wrap: wrap; }
+        nav a { color: #e0e0e0; text-decoration: none; font-size: 14px; transition: color 0.3s; }
+        nav a:hover, nav a.active { color: #d4af37; font-weight: bold; }
+        main { flex: 1; display: flex; justify-content: center; align-items: center; padding: 40px 20px; }
+        .card { background: #fff; width: 100%; max-width: 900px; padding: 40px 50px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: center; }
+        .card h1 { color: #111827; font-size: 28px; margin-bottom: 8px; }
+        .card h2 { color: #1e4b8a; font-size: 18px; font-weight: 600; margin-bottom: 18px; }
+        .card p.intro { color: #4b5563; font-size: 14px; line-height: 1.6; max-width: 680px; margin: 0 auto 30px auto; }
+        .projects-list { display: flex; flex-direction: column; gap: 15px; text-align: left; margin-bottom: 35px; }
+        .project-item { background: #f8fafc; border-left: 4px solid #d4af37; padding: 18px 22px; border-radius: 6px; }
+        .project-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; flex-wrap: wrap; gap: 8px; }
+        .project-header h3 { color: #1e4b8a; font-size: 16px; }
+        .badge { background: #1e4b8a; color: #fff; font-size: 11px; padding: 3px 10px; border-radius: 12px; }
+        .project-item p { color: #555; font-size: 13.5px; line-height: 1.4; }
+        .btn-inicio { display: inline-block; background: #1e4b8a; color: #fff; text-decoration: none; padding: 12px 26px; border-radius: 6px; font-size: 14px; font-weight: 600; transition: background 0.3s; }
+        .btn-inicio:hover { background: #153666; }
+        footer { background-color: #0b0c10; color: #ccc; text-align: center; padding: 15px; font-size: 12px; }
+        footer span { color: #d4af37; }
+    </style>
+</head>
 <body>
     <header>
         <div class="logo-container">
-    <img src="Logo.png" alt="Logo CITEC S.A.S." style="height: 45px; width: auto; border-radius: 8px;">
-    <div class="brand-name">Ingenieros Asociados <span>CITEC S.A.S.</span></div>
-</div>
-
-           
+            <div class="logo-box">IA</div>
+            <div class="brand-name">Ingenieros Asociados <span>CITEC S.A.S.</span></div>
         </div>
         <nav>
-        <ul>                <li><a href="index.html">Inicio</a></li>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
                 <li><a href="civil.html">Civil</a></li>
                 <li><a href="industrial.html">Industrial</a></li>
                 <li><a href="agricola.html">Agrícola</a></li>
